@@ -149,7 +149,7 @@
 
 # Should be a list `something, a second thing, or a third thing` or `something, a thing to do a thing`
 # -- This rule is experimental, if you find it has a high false-positive rate, please let the maintainer know
-#(?:^|[?!.] )(?:(?![Ff]or example|Currently|In \w)[^()?!;,.])+, a(?:\s+(?!and|to\b)\w+)+?\s+an?\b(?![^.:!]+, (?:and|or)\b)
+(?:^|[?!.] )(?:(?![Ff]or example|Currently|In \w)[^()?!;,.])+, a(?:\s+(?!and|to\b)\w+)+?\s+an?\b(?![^.:!]+, (?:and|or)\b)
 
 # Should be present tense
 (?<=\bhas to )\w+ed\b
@@ -343,7 +343,7 @@
 \bare higher than\b
 
 # Should be `exceeds`
-#\bis higher than\b
+\bis higher than\b
 
 # Should be `... exists`
 \b(?:an?|the) \w+[a-rt-z] already exist\b
@@ -407,7 +407,7 @@
 
 # Often should be `if`/`when` (or reworded)
 # unless describing exceptional cases (i.e. emergencies)
-#(?<!just )\bin case\b(?! (?:I|s?he|they|of|we|you))
+(?<!just )\bin case\b(?! (?:I|s?he|they|of|we|you))
 
 # Should be `in`
 (?<=\b(?:go|reach) back )into(?= time\b)
@@ -514,13 +514,13 @@ CLoud
 \bgoing to bad(?!-)\b
 
 # Should be `greater than`
-#\bhigher than\b(?! ever)
+\bhigher than\b(?! ever)
 
 # Should be `Homebrew`
 \bHomeBrew\b
 
 # Should be `ID` (unless it's a flag/property/RCS variable)
-#(?<![-\.*$])\bId\b(?![(=:])
+(?<![-\.*$])\bId\b(?![(=:])
 
 # Should be `in front of`
 \bin from of\b
@@ -634,7 +634,7 @@ CLoud
 \bPowerpoint\b
 
 # Should be `opt-in`
-#(?<!\scan|for)(?<!\smust)(?<!\sif)\sopt in\s(?! to)
+(?<!\scan|for)(?<!\smust)(?<!\sif)\sopt in\s(?! to)
 
 # Should be `out-of-date` if acting as an adjective before a noun
 \bout of date(?= \w{3,}\b)
@@ -944,7 +944,10 @@ socio-economic
 \bup side down\b
 
 # Should be `URI` or `uri` unless it refers to a person named `Uri` (or a flag)
-#(?<![-\.])\bUri\b(?![(])
+(?<![-\.])\bUri\b(?![(])
+
+# Should be `uses`
+(?<=[a-z] user )users(?= [a-z])
 
 # Should be `uses`
 (?<=[a-z] user )users(?= [a-z])
@@ -1025,7 +1028,7 @@ would'nt
 Whatsapp
 
 # Should probably be `when`/`where` or reworded
-#\bat the point\b
+\bat the point\b
 
 # Should be `whereas`
 \bwhere as\b
@@ -1053,13 +1056,10 @@ Whatsapp
 \b[Ww]orkaround(?= an?\b)
 
 # Should be `workarounds`
-#\bwork[- ]arounds\b
+\bwork[- ]arounds\b
 
 # Should be `workaround`
 (?:(?:[Aa]|[Tt]he|ugly)\swork[- ]around\b|\swork[- ]around\s+for)
-
-# Should be `workaround`
-\b[Ww]alk[- ]around\b
 
 # Should be `worst`
 (?i)worse-case
@@ -1091,7 +1091,7 @@ Whatsapp
 [ı](?=[A-Za-z]{2,})|(?<=[A-Za-z]{2})[ı]|(?<=[A-Za-z])[ı](?=[A-Za-z])
 
 # Should be `neither/nor` -- or reword
-#(?<!do )\bnot\b([^.?!"/(](?!neither|,.*?,))+\bnor\b
+(?<!do )\bnot\b([^.?!"/(](?!neither|,.*?,))+\bnor\b
 
 # Should be `neither/nor` (plus rewording the beginning)
 # This is probably a double negative...
