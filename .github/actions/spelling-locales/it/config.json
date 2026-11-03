@@ -1,5 +1,5 @@
 {
-  "ignore-pattern": "[^'a-zàéèíìîóòúùA-Z]",
+  "ignore-pattern": "[^'a-zàéèíìîóòúùA-ZÀÉÈÍÌÎÓÒÚÙ]",
   "upper-pattern": "[A-ZÀÉÈÍÌÎÓÒÚÙ]",
   "lower-pattern": "[a-zàéèíìîóòúù]",
   "not-lower-pattern": "[^a-zàéèíìîóòúù]",
