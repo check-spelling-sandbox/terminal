@@ -78,8 +78,15 @@ jobs:
       contents: read
       pull-requests: read
       actions: read
-    runs-on: ubuntu-latest
-    if: ${{ (contains(github.event_name, 'pull_request') && github.event.pull_request.state == 'open') || github.event_name == 'push' }}
+      security-events: write
+    outputs:
+      followup: ${{ steps.spelling.outputs.followup }}
+    runs-on: ubuntu-26.04
+    if: ${{ (contains(github.event_name, 'pull_request') && github.event.pull_request.state == 'open') || github.event_name == 'push' || github.event_name == 'merge_group' }}
+    concurrency:
+      group: spelling-${{ github.event.pull_request.number || github.ref }}
+      # note: If you use only_check_changed_files, you do not want cancel-in-progress
+      cancel-in-progress: true
     steps:
       - name: check-spelling
         id: spelling
@@ -203,7 +210,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix: ${{ needs.locales.outputs.locales && fromJson(needs.locales.outputs.locales) }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     name: ${{ matrix.name }}
     permissions:
       contents: read
