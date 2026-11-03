@@ -1,9 +1,9 @@
 {
   "ignore-pattern": "[^'a-zàéèíìîóòúùA-Z]",
-  "upper-pattern": "[A-Z]",
+  "upper-pattern": "[A-ZÀÉÈÍÌÎÓÒÚÙ]",
   "lower-pattern": "[a-zàéèíìîóòúù]",
   "not-lower-pattern": "[^a-zàéèíìîóòúù]",
-  "not-upper-or-lower-pattern": "[^A-Za-zàéèíìîóòúù]",
+  "not-upper-or-lower-pattern": "[^A-ZÀÉÈÍÌÎÓÒÚÙa-zàéèíìîóòúù]",
   "punctuation-pattern": "'",
   "allow-hunspell": true,
   "dictionary_url": "https://raw.githubusercontent.com/check-spelling/spell-check-this/8b55e6b61a523f53712b749e5e3083cf72984c3b/.github/actions/spelling/expect.txt",
