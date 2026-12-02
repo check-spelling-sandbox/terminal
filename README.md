@@ -2,7 +2,7 @@
 
 [![Terminal Build Status](https://dev.azure.com/shine-oss/terminal/_apis/build/status%2FTerminal%20CI?branchName=main)](https://dev.azure.com/shine-oss/terminal/_build/latest?definitionId=1&branchName=main)
 
-# Welcome to the Windows Terminal, Console and Command-Line repo
+# Wlcome to the Windows Terminal, Console and Command-Line repo
 
 <details>
   <summary><strong>Table of Contents</strong></summary>
@@ -43,7 +43,7 @@ This repository contains the source code for:
 
 * [Windows Terminal](https://aka.ms/terminal)
 * [Windows Terminal Preview](https://aka.ms/terminal-preview)
-* The Windows console host (`conhost.exe`)
+* The Windows cnsole host (`conhost.exe`)
 * Components shared between the two projects
 * [ColorTool](./src/tools/ColorTool)
 * [Sample projects](./samples)
@@ -56,7 +56,7 @@ Related repositories include:
 * [Console API Documentation](https://github.com/MicrosoftDocs/Console-Docs)
 * [Cascadia Code Font](https://github.com/Microsoft/Cascadia-Code)
 
-## Installing and running Windows Terminal
+## Installing and rnning Windows Terminal
 
 > [!NOTE]
 > Windows Terminal requires Windows 10 2004 (build 19041) or later
