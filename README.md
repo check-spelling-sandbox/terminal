@@ -43,7 +43,7 @@ This repository contains the source code for:
 
 * [Windows Terminal](https://aka.ms/terminal)
 * [Windows Terminal Preview](https://aka.ms/terminal-preview)
-* The Windows console host (`conhost.exe`)
+* The Windows cnsole host (`conhost.exe`)
 * Components shared between the two projects
 * [ColorTool](./src/tools/ColorTool)
 * [Sample projects](./samples)
